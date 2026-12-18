@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VUE — Your World. One Journey. | Modern TravelTech App</title>
+  <meta name="description" content="VUE (Voyage, Unite &amp; Explore) brings transparent stays, local bites, hidden gems, AI itineraries, group coordination, expense splitting, and privacy-first controls into one travel app.">
+  <meta name="theme-color" content="#081426">
+
+  <!-- Preconnect & Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23081426'/%3E%3Cpath d='M8 10L16 23L24 10' stroke='%2338BDF8' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3Ccircle cx='16' cy='9' r='2.2' fill='%23FFFFFF'/%3E%3C/svg%3E">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="VUE — Your World. One Journey. Home">
+        <svg class="brand-mark" width="34" height="34" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="10" fill="url(#vueLogoGrad)"/>
+          <path d="M10.5 12.5L18 25L25.5 12.5" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="18" cy="11" r="2.2" fill="#7DD3FC"/>
+          <defs>
+            <linearGradient id="vueLogoGrad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#0F294A"/>
+              <stop offset="1" stop-color="#0EA5E9"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">VUE</span>
+          <span class="brand-sub">Voyage · Unite · Explore</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#features" class="nav-link">Features</a></li>
+          <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+          <li><a href="#why-vue" class="nav-link">Why VUE</a></li>
+          <li><a href="#download" class="nav-link">Download</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#download" class="btn btn-nav-cta">Get Early Access</a>
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-open"
+          aria-label="Open navigation menu"
+          aria-controls="mobile-nav-dialog"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top" aria-labelledby="hero-heading">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="assets/images/hero-coast.jpg"
+          srcset="assets/images/hero-coast-768.jpg 768w, assets/images/hero-coast.jpg 1344w"
+          sizes="100vw"
+          alt=""
+          width="1344"
+          height="756"
+          fetchpriority="high"
+          decoding="async"
+          class="hero-bg-img"
+        >
+        <div class="hero-scrim"></div>
+        <div class="hero-glow"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-dot" aria-hidden="true"></span>
+            <span>Your World. One Journey. &middot; Launching 2026</span>
+          </div>
+
+          <h1 id="hero-heading" class="hero-title">
+            Every Journey Begins with <span class="text-gradient-sky">VUE.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Discover stays, explore destinations, plan smarter, and travel together. Everything you need for your next adventure, in one app.
+          </p>
+
+          <div class="hero-ctas">
+            <a
+              href="GOOGLE_PLAY_LINK"
+              class="store-btn store-btn-primary"
+              data-store="google-play"
+              aria-label="Download on Google Play"
+            >
+              <svg class="store-icon" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M3.61 1.814L13.793 12 3.61 22.186a1.5 1.5 0 0 1-.46-1.08V2.894c0-.417.17-.804.46-1.08zm1.425-.86l11.298 6.486-2.54 2.54L5.035.954zm12.71 7.3l3.187 1.83c.96.552.96 1.944 0 2.496l-3.187 1.83-2.803-2.803 2.803-3.353zM5.035 23.046l8.758-8.758 2.54 2.54-11.298 6.218z"/>
+              </svg>
+              <span class="store-btn-text">
+                <span class="store-kicker">Coming Soon on</span>
+                <span class="store-label">Download on Google Play</span>
+              </span>
+            </a>
+
+            <a
+              href="APP_STORE_LINK"
+              class="store-btn store-btn-glass"
+              data-store="app-store"
+              aria-label="Download on the App Store"
+            >
+              <svg class="store-icon" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z"/>
+              </svg>
+              <span class="store-btn-text">
+                <span class="store-kicker">Pre-Release for iOS</span>
+                <span class="store-label">Download on the App Store</span>
+              </span>
+            </a>
+          </div>
+
+          <ul class="hero-trust-strip" aria-label="Core VUE guarantees">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Zero hidden stay fees</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>AI-curated itineraries</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Consent-first privacy</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Stylish Interactive Smartphone Mockup -->
+        <div class="hero-mockup-wrap">
+          <!-- Floating context chips -->
+          <div class="float-pill float-pill-top" aria-hidden="true">
+            <span class="float-pill-icon float-icon-sky">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </span>
+            <span>
+              <strong>VUE Shield</strong>
+              <small>Live location paused</small>
+            </span>
+          </div>
+
+          <div class="float-pill float-pill-bottom" aria-hidden="true">
+            <span class="float-pill-icon float-icon-emerald">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </span>
+            <span>
+              <strong>VUE Split</strong>
+              <small>4 friends &middot; All settled</small>
+            </span>
+          </div>
+
+          <div class="phone-frame" role="region" aria-label="Interactive VUE mobile app preview">
+            <div class="phone-notch" aria-hidden="true">
+              <span class="phone-speaker"></span>
+              <span class="phone-camera"></span>
+            </div>
+
+            <div class="phone-screen">
+              <!-- Status Bar -->
+              <div class="app-status-bar" aria-hidden="true">
+                <span>9:41</span>
+                <span class="app-status-icons">
+                  <svg width="14" height="10" viewBox="0 0 16 12" fill="currentColor"><rect x="1" y="7" width="2.5" height="4" rx="0.8"/><rect x="5" y="5" width="2.5" height="6" rx="0.8"/><rect x="9" y="3" width="2.5" height="8" rx="0.8"/><rect x="13" y="1" width="2.5" height="10" rx="0.8"/></svg>
+                  <svg width="18" height="10" viewBox="0 0 20 11" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="1" y="1.5" width="15" height="8" rx="2"/><rect x="2.6" y="3" width="10.5" height="5" rx="1" fill="currentColor" stroke="none"/><path d="M17.5 4v3" stroke-linecap="round"/></svg>
+                </span>
+              </div>
+
+              <!-- App Header -->
+              <div class="app-top-bar">
+                <div>
+                  <span class="app-greeting">Active Journey</span>
+                  <h2 class="app-trip-title">Amalfi Coast</h2>
+                </div>
+                <div class="app-avatars" aria-label="4 travelers in this trip">
+                  <span class="avatar-dot av-1">M</span>
+                  <span class="avatar-dot av-2">S</span>
+                  <span class="avatar-dot av-3">A</span>
+                  <span class="avatar-dot av-more">+1</span>
+                </div>
+              </div>
+
+              <!-- Interactive App Tabs -->
+              <div class="app-tabs" role="tablist" aria-label="Preview VUE app views">
+                <button type="button" class="app-tab is-active" role="tab" aria-selected="true" aria-controls="panel-overview" id="tab-overview" data-phone-tab="overview">Trip</button>
+                <button type="button" class="app-tab" role="tab" aria-selected="false" aria-controls="panel-stays" id="tab-stays" data-phone-tab="stays">Stays</button>
+                <button type="button" class="app-tab" role="tab" aria-selected="false" aria-controls="panel-split" id="tab-split" data-phone-tab="split">Split</button>
+              </div>
+
+              <!-- Tab Panel 1: Trip Overview -->
+              <div class="app-panel is-active" id="panel-overview" role="tabpanel" aria-labelledby="tab-overview">
+                <div class="app-hero-card">
+                  <div class="app-hero-card-top">
+                    <span class="app-chip">VUE Planner &middot; AI</span>
+                    <span class="app-dates">Oct 14 – 19</span>
+                  </div>
+                  <p class="app-card-headline">Day 2: Ravello Cliffs &amp; Coastal Bites</p>
+                  <div class="app-progress-row">
+                    <span>4 stops planned</span>
+                    <span>75% ready</span>
+                  </div>
+                  <div class="app-progress-track" aria-hidden="true">
+                    <span class="app-progress-fill" style="width: 75%"></span>
+                  </div>
+                </div>
+
+                <div class="app-mini-list">
+                  <div class="app-list-item">
+                    <span class="app-item-badge badge-explore">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+                    </span>
+                    <div class="app-item-copy">
+                      <strong>Villa Cimbrone Terrace</strong>
+                      <span>09:30 &middot; Hidden gem lookout</span>
+                    </div>
+                    <span class="app-item-tag">Explore</span>
+                  </div>
+
+                  <div class="app-list-item">
+                    <span class="app-item-badge badge-bites">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/></svg>
+                    </span>
+                    <div class="app-item-copy">
+                      <strong>Trattoria da Lorenzo</strong>
+                      <span>13:15 &middot; Local sea-view lunch</span>
+                    </div>
+                    <span class="app-item-tag">Bites</span>
+                  </div>
+
+                  <div class="app-list-item">
+                    <span class="app-item-badge badge-together">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    </span>
+                    <div class="app-item-copy">
+                      <strong>VUE Together</strong>
+                      <span>3/4 synced &middot; Consent on</span>
+                    </div>
+                    <span class="app-status-live">Live</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Tab Panel 2: Transparent Stays -->
+              <div class="app-panel" id="panel-stays" role="tabpanel" aria-labelledby="tab-stays" hidden>
+                <div class="app-stay-card">
+                  <div class="app-stay-photo">
+                    <img src="assets/images/stay-terrace-640.jpg" alt="Cliffside infinity terrace stay preview" width="640" height="480" loading="lazy">
+                    <span class="app-price-guarantee">No surprise fees</span>
+                  </div>
+                  <div class="app-stay-body">
+                    <div class="app-stay-header">
+                      <strong>Casa Azure Cliff Suite</strong>
+                      <span class="app-rating">4.94</span>
+                    </div>
+                    <p class="app-stay-meta">Positano &middot; 5 nights &middot; 4 guests</p>
+                    <div class="app-price-breakdown">
+                      <div><span>Base rate</span><span>$920</span></div>
+                      <div><span>Taxes &amp; cleaning</span><span>Included</span></div>
+                      <div class="app-price-total"><span>Total upfront</span><span>$920</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Tab Panel 3: Group Split -->
+              <div class="app-panel" id="panel-split" role="tabpanel" aria-labelledby="tab-split" hidden>
+                <div class="app-split-summary">
+                  <span class="app-chip">VUE Split</span>
+                  <div class="app-split-amount">+$128.50</div>
+                  <p>You are owed across 3 shared trip costs</p>
+                </div>
+                <div class="app-mini-list">
+                  <div class="app-list-item">
+                    <span class="app-item-badge badge-stays">S</span>
+                    <div class="app-item-copy">
+                      <strong>Cliff Suite Deposit</strong>
+                      <span>Split 4 ways &middot; Paid by you</span>
+                    </div>
+                    <span class="app-amount-pos">+$230</span>
+                  </div>
+                  <div class="app-list-item">
+                    <span class="app-item-badge badge-bites">B</span>
+                    <div class="app-item-copy">
+                      <strong>Coastal Ferry &amp; Gelato</strong>
+                      <span>Split 4 ways &middot; Paid by Sara</span>
+                    </div>
+                    <span class="app-amount-neg">-$31.50</span>
+                  </div>
+                  <div class="app-list-item">
+                    <span class="app-item-badge badge-explore">E</span>
+                    <div class="app-item-copy">
+                      <strong>Scooter Rentals</strong>
+                      <span>Split 2 ways &middot; Settled</span>
+                    </div>
+                    <span class="app-item-tag">Done</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Bottom App Bar -->
+              <div class="app-bottom-nav" aria-hidden="true">
+                <span class="is-current">Home</span>
+                <span>Plan</span>
+                <span>Together</span>
+                <span>Shield</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section features-section" id="features" aria-labelledby="features-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">The VUE Ecosystem</span>
+          <h2 id="features-heading" class="section-title">Seven tools crafted for one effortless trip.</h2>
+          <p class="section-lead">
+            From booking transparent stays to navigating hidden trails and settling group bills, VUE replaces fragmented travel tabs with one cohesive platform.
+          </p>
+        </div>
+
+        <div class="features-bento">
+          <!-- 1. VUE Stays (Span 6) -->
+          <article class="feature-card feature-card-wide reveal">
+            <div class="feature-card-body">
+              <div class="feature-top-row">
+                <div class="feature-icon-box icon-sky" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5.5v-6.5h-5V21H4a1 1 0 0 1-1-1v-9.5z"/>
+                  </svg>
+                </div>
+                <span class="feature-tag">Transparent Pricing</span>
+              </div>
+              <h3 class="feature-title">VUE Stays</h3>
+              <p class="feature-desc">
+                Discover accommodations with transparent pricing and no surprise charges. What you see on card one is the full price at checkout.
+              </p>
+              <div class="feature-micro-ui stays-micro" aria-hidden="true">
+                <div class="micro-pill"><span>Nightly + Taxes</span><strong>$184 total</strong></div>
+                <div class="micro-pill micro-pill-accent"><span>Hidden service fees</span><strong>$0.00</strong></div>
+              </div>
+            </div>
+            <div class="feature-media-thumb">
+              <img
+                src="assets/images/stay-terrace.jpg"
+                srcset="assets/images/stay-terrace-640.jpg 640w, assets/images/stay-terrace.jpg 1152w"
+                sizes="(max-width: 768px) 100vw, 320px"
+                alt="Minimalist luxury terrace overlooking calm alpine water and mountains"
+                width="1152"
+                height="864"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+          </article>
+
+          <!-- 4. VUE Planner (Span 6) -->
+          <article class="feature-card feature-card-wide reveal">
+            <div class="feature-card-body">
+              <div class="feature-top-row">
+                <div class="feature-icon-box icon-indigo" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9L12 3z"/>
+                    <path d="M5 19l1-2.5L8.5 15.5 6 14.5 5 12l-1 2.5-2.5 1 2.5 1L5 19z"/>
+                    <path d="M19 20l.8-2 2-.8-2-.8-.8-2-.8 2-2 .8 2 .8.8 2z"/>
+                  </svg>
+                </div>
+                <span class="feature-tag">AI-Powered</span>
+              </div>
+              <h3 class="feature-title">VUE Planner</h3>
+              <p class="feature-desc">
+                Generate personalised AI-powered travel itineraries tailored to your pace, budget, weather shifts, and transit times.
+              </p>
+              <div class="planner-preview" aria-hidden="true">
+                <div class="planner-step"><span class="dot-time">09:00</span><span>Sunrise viewpoint &amp; espresso walk</span></div>
+                <div class="planner-step"><span class="dot-time">13:30</span><span>Coastal boat transfer (auto-scheduled)</span></div>
+                <div class="planner-step"><span class="dot-time">19:45</span><span>Sunset dining reservation synced</span></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. VUE Bites (Span 4) -->
+          <article class="feature-card reveal">
+            <div class="feature-top-row">
+              <div class="feature-icon-box icon-amber" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/>
+                  <path d="M7 2v20"/>
+                  <path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/>
+                </svg>
+              </div>
+              <span class="feature-tag">Local Flavors</span>
+            </div>
+            <h3 class="feature-title">VUE Bites</h3>
+            <p class="feature-desc">
+              Find amazing local restaurants and food experiences—from neighborhood bakeries to chef-led tastings beyond the tourist traps.
+            </p>
+          </article>
+
+          <!-- 3. VUE Explore (Span 4) -->
+          <article class="feature-card feature-card-photo reveal">
+            <div class="feature-top-row">
+              <div class="feature-icon-box icon-teal" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/>
+                  <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
+                </svg>
+              </div>
+              <span class="feature-tag">Curated Spots</span>
+            </div>
+            <h3 class="feature-title">VUE Explore</h3>
+            <p class="feature-desc">
+              Discover sightseeing spots, hidden gems, and local attractions matched to golden hour light and crowd levels.
+            </p>
+            <div class="feature-inline-img">
+              <img
+                src="assets/images/explore-fjord.jpg"
+                srcset="assets/images/explore-fjord-640.jpg 640w, assets/images/explore-fjord.jpg 1152w"
+                sizes="(max-width: 768px) 100vw, 360px"
+                alt="Scenic coastal cliffside trail overlooking deep blue ocean waters"
+                width="1152"
+                height="864"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+          </article>
+
+          <!-- 5. VUE Together (Span 4) -->
+          <article class="feature-card reveal">
+            <div class="feature-top-row">
+              <div class="feature-icon-box icon-sky" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                </svg>
+              </div>
+              <span class="feature-tag">Group Sync</span>
+            </div>
+            <h3 class="feature-title">VUE Together</h3>
+            <p class="feature-desc">
+              Plan trips with friends, coordinate activities with shared voting, and share live locations strictly with your explicit consent.
+            </p>
+            <div class="together-avatars" aria-hidden="true">
+              <span class="t-av">Maya</span>
+              <span class="t-av">Liam</span>
+              <span class="t-av">Zoe</span>
+              <span class="t-status">Consent Active</span>
+            </div>
+          </article>
+
+          <!-- 6. VUE Split (Span 6) -->
+          <article class="feature-card feature-card-split reveal">
+            <div class="feature-top-row">
+              <div class="feature-icon-box icon-emerald" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="5" width="20" height="14" rx="2"/>
+                  <line x1="2" y1="10" x2="22" y2="10"/>
+                  <path d="M7 15h3"/>
+                </svg>
+              </div>
+              <span class="feature-tag">Multi-Currency</span>
+            </div>
+            <div class="split-card-layout">
+              <div>
+                <h3 class="feature-title">VUE Split</h3>
+                <p class="feature-desc">
+                  Easily manage and split group travel expenses across currencies. Log stays, dinners, and transit in seconds with clean settlement summaries.
+                </p>
+              </div>
+              <div class="split-widget" aria-hidden="true">
+                <div class="split-row"><span>Villa Deposit</span><strong>$230.00 / ea</strong></div>
+                <div class="split-row"><span>Ferry Passes</span><strong>$24.50 / ea</strong></div>
+                <div class="split-row split-total"><span>Auto-Balance</span><strong>1 Transfer</strong></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. VUE Shield (Span 6) -->
+          <article class="feature-card feature-card-shield reveal">
+            <div class="feature-top-row">
+              <div class="feature-icon-box icon-navy" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                  <path d="M9 12l2 2 4-4"/>
+                </svg>
+              </div>
+              <span class="feature-tag">Privacy First</span>
+            </div>
+            <div class="shield-card-layout">
+              <div>
+                <h3 class="feature-title">VUE Shield</h3>
+                <p class="feature-desc">
+                  Privacy-focused security and granular user controls. Pause location sharing anytime, lock trip documents, and keep personal data off ad networks.
+                </p>
+              </div>
+              <ul class="shield-controls" aria-hidden="true">
+                <li><span>Trip-only location</span><span class="toggle-pill on">ON</span></li>
+                <li><span>Zero ad-tracking</span><span class="toggle-pill on">LOCKED</span></li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="section how-section" id="how-it-works" aria-labelledby="how-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">How It Works</span>
+          <h2 id="how-heading" class="section-title">From spark to takeoff in three calm steps.</h2>
+          <p class="section-lead">
+            Designed to keep every traveler aligned before, during, and after the trip.
+          </p>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="step-card reveal">
+            <div class="step-num" aria-hidden="true">01</div>
+            <div class="step-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"/>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+            </div>
+            <h3 class="step-title">Discover your destination.</h3>
+            <p class="step-desc">
+              Browse transparent stays with zero hidden fees alongside curated local bites, scenic spots, and authentic neighborhood gems.
+            </p>
+          </li>
+
+          <li class="step-card reveal">
+            <div class="step-num" aria-hidden="true">02</div>
+            <div class="step-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                <line x1="16" y1="2" x2="16" y2="6"/>
+                <line x1="8" y1="2" x2="8" y2="6"/>
+                <line x1="3" y1="10" x2="21" y2="10"/>
+              </svg>
+            </div>
+            <h3 class="step-title">Plan your perfect journey.</h3>
+            <p class="step-desc">
+              Generate a smart AI itinerary tuned to your travel style, then refine routes, bookings, and reservations in a shared workspace.
+            </p>
+          </li>
+
+          <li class="step-card reveal">
+            <div class="step-num" aria-hidden="true">03</div>
+            <div class="step-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3 class="step-title">Explore and travel together.</h3>
+            <p class="step-desc">
+              Stay synced on the ground with consent-based live location, split expenses automatically in real time, and stay protected with VUE Shield.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Why Choose VUE Section -->
+    <section class="section why-section" id="why-vue" aria-labelledby="why-heading">
+      <div class="container why-grid">
+        <div class="why-intro reveal">
+          <span class="section-eyebrow section-eyebrow-light">Why Choose VUE?</span>
+          <h2 id="why-heading" class="section-title section-title-light">
+            Built for travelers tired of hidden fees and scattered apps.
+          </h2>
+          <p class="why-lead">
+            Most trips demand a booking app, a maps list, a chat thread, a spreadsheet, and a notes doc. VUE unites the entire lifecycle with clarity and respect for your privacy.
+          </p>
+
+          <div class="why-visual-card">
+            <img
+              src="assets/images/explore-fjord.jpg"
+              srcset="assets/images/explore-fjord-640.jpg 640w, assets/images/explore-fjord.jpg 1152w"
+              sizes="(max-width: 960px) 100vw, 480px"
+              alt="Winding coastal path overlooking blue sea stacks and open horizon"
+              width="1152"
+              height="864"
+              loading="lazy"
+              decoding="async"
+              class="why-img"
+            >
+            <div class="why-img-caption">
+              <span class="why-caption-kicker">VUE Philosophy</span>
+              <strong>Voyage · Unite · Explore</strong>
+            </div>
+          </div>
+        </div>
+
+        <ul class="why-pillars">
+          <li class="pillar-card reveal">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </span>
+            <div>
+              <h3>Transparent accommodation pricing</h3>
+              <p>Upfront nightly rates with taxes and fees displayed clearly from your very first search—never at the final screen.</p>
+            </div>
+          </li>
+
+          <li class="pillar-card reveal">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>
+            </span>
+            <div>
+              <h3>All-in-one travel experience</h3>
+              <p>Stays, dining, sightseeing, itineraries, group chat context, and expense tracking seamlessly connected in one place.</p>
+            </div>
+          </li>
+
+          <li class="pillar-card reveal">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9L12 3z"/></svg>
+            </span>
+            <div>
+              <h3>Personalised AI-powered planning</h3>
+              <p>Adaptive schedules that balance must-see landmarks, local food spots, and breathing room around how you actually like to travel.</p>
+            </div>
+          </li>
+
+          <li class="pillar-card reveal">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </span>
+            <div>
+              <h3>Seamless group coordination</h3>
+              <p>Keep everyone on the same page with shared day plans, activity polls, and opt-in live location check-ins.</p>
+            </div>
+          </li>
+
+          <li class="pillar-card reveal">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </span>
+            <div>
+              <h3>Easy expense management</h3>
+              <p>Split stays, meals, and group transport fairly in real time without awkward spreadsheets at the end of the holiday.</p>
+            </div>
+          </li>
+
+          <li class="pillar-card reveal">
+            <span class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </span>
+            <div>
+              <h3>Privacy-focused features</h3>
+              <p>Explicit consent for every shared location, one-tap pause controls, encrypted trip records, and zero surveillance monetization.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Download App Section -->
+    <section class="section download-section" id="download" aria-labelledby="download-heading">
+      <div class="container">
+        <div class="download-card reveal">
+          <div class="download-glow" aria-hidden="true"></div>
+          <div class="download-content">
+            <span class="section-eyebrow section-eyebrow-light">Get the VUE App</span>
+            <h2 id="download-heading" class="download-title">
+              Your next adventure is just one tap away.
+            </h2>
+            <p class="download-subtitle">
+              VUE is currently preparing for public launch on Android and iOS. Select your platform below to check store availability or join our early-access wave.
+            </p>
+
+            <div class="download-ctas">
+              <a
+                href="GOOGLE_PLAY_LINK"
+                class="store-btn store-btn-white"
+                data-store="google-play"
+                aria-label="Download on Google Play"
+              >
+                <svg class="store-icon" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M3.61 1.814L13.793 12 3.61 22.186a1.5 1.5 0 0 1-.46-1.08V2.894c0-.417.17-.804.46-1.08zm1.425-.86l11.298 6.486-2.54 2.54L5.035.954zm12.71 7.3l3.187 1.83c.96.552.96 1.944 0 2.496l-3.187 1.83-2.803-2.803 2.803-3.353zM5.035 23.046l8.758-8.758 2.54 2.54-11.298 6.218z"/>
+                </svg>
+                <span class="store-btn-text">
+                  <span class="store-kicker">Android &middot; Pre-Release</span>
+                  <span class="store-label">Download on Google Play</span>
+                </span>
+              </a>
+
+              <a
+                href="APP_STORE_LINK"
+                class="store-btn store-btn-outline-light"
+                data-store="app-store"
+                aria-label="Download on the App Store"
+              >
+                <svg class="store-icon" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z"/>
+                </svg>
+                <span class="store-btn-text">
+                  <span class="store-kicker">iPhone &middot; Pre-Release</span>
+                  <span class="store-label">Download on the App Store</span>
+                </span>
+              </a>
+            </div>
+
+            <p class="download-status-note">
+              Not yet live on public stores &mdash;
+              <button type="button" class="inline-waitlist-trigger" data-open-waitlist>
+                request early access notification
+              </button>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#top" class="brand-logo brand-logo-footer" aria-label="VUE Home">
+            <svg class="brand-mark" width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <rect width="36" height="36" rx="10" fill="url(#vueFooterGrad)"/>
+              <path d="M10.5 12.5L18 25L25.5 12.5" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="18" cy="11" r="2.2" fill="#7DD3FC"/>
+              <defs>
+                <linearGradient id="vueFooterGrad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#0F294A"/>
+                  <stop offset="1" stop-color="#0EA5E9"/>
+                </linearGradient>
+              </defs>
+            </svg>
+            <span class="brand-text">
+              <span class="brand-name">VUE</span>
+              <span class="brand-sub">Your World. One Journey.</span>
+            </span>
+          </a>
+          <p class="footer-tagline">
+            Voyage, Unite &amp; Explore — building thoughtful, transparent, and privacy-first software for modern travelers.
+          </p>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer">
+          <div class="footer-col">
+            <h3 class="footer-heading">Company</h3>
+            <ul>
+              <li><button type="button" class="footer-link-btn" data-info-modal="about">About Us</button></li>
+              <li><button type="button" class="footer-link-btn" data-info-modal="contact">Contact</button></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3 class="footer-heading">Legal</h3>
+            <ul>
+              <li><button type="button" class="footer-link-btn" data-info-modal="privacy">Privacy Policy</button></li>
+              <li><button type="button" class="footer-link-btn" data-info-modal="terms">Terms &amp; Conditions</button></li>
+            </ul>
+          </div>
+        </nav>
+
+        <div class="footer-social">
+          <h3 class="footer-heading">Connect</h3>
+          <ul class="social-list">
+            <li>
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="VUE on Instagram">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="VUE on YouTube">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/>
+                  <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="VUE on LinkedIn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                  <rect x="2" y="9" width="4" height="12"/>
+                  <circle cx="4" cy="4" r="2"/>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>Copyright &copy; 2026 VUE. All rights reserved.</p>
+        <p class="footer-bottom-tag">Voyage &middot; Unite &amp; Explore</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Navigation Dialog -->
+  <dialog id="mobile-nav-dialog" class="mobile-nav-dialog" aria-labelledby="mobile-nav-title" closedby="any">
+    <div class="mobile-nav-panel">
+      <div class="mobile-nav-header">
+        <span id="mobile-nav-title" class="mobile-nav-brand">VUE Menu</span>
+        <button type="button" class="dialog-close-btn" id="mobile-menu-close" aria-label="Close navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#features" class="mobile-nav-link">Features</a></li>
+          <li><a href="#how-it-works" class="mobile-nav-link">How It Works</a></li>
+          <li><a href="#why-vue" class="mobile-nav-link">Why VUE</a></li>
+          <li><a href="#download" class="mobile-nav-link">Download</a></li>
+        </ul>
+      </nav>
+      <div class="mobile-nav-footer">
+        <a href="#download" class="btn btn-primary mobile-nav-cta">Get Early Access</a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Store Pre-Launch / Early Access Dialog -->
+  <dialog id="store-modal" class="vue-dialog" aria-labelledby="store-modal-title" closedby="any">
+    <div class="dialog-surface">
+      <div class="dialog-head">
+        <span class="dialog-badge" id="store-modal-badge">Early Access</span>
+        <button type="button" class="dialog-close-btn" data-close-dialog aria-label="Close dialog">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+
+      <h1 id="store-modal-title" class="dialog-title">VUE is launching soon.</h1>
+      <p id="store-modal-desc" class="dialog-desc">
+        We are finalizing our beta release for iOS and Android. Leave your email below and we will send you a direct invite as soon as store downloads go live.
+      </p>
+
+      <form id="waitlist-form" class="waitlist-form">
+        <label for="waitlist-email" class="waitlist-label">Email address</label>
+        <div class="waitlist-input-row">
+          <input
+            id="waitlist-email"
+            type="email"
+            name="email"
+            autocomplete="email"
+            placeholder="you@example.com"
+            required
+            autofocus
+          >
+          <button type="submit" class="btn btn-primary">Notify Me</button>
+        </div>
+        <p class="waitlist-feedback" id="waitlist-feedback" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- Company & Legal Information Dialog -->
+  <dialog id="info-modal" class="vue-dialog" aria-labelledby="info-modal-title" closedby="any">
+    <div class="dialog-surface">
+      <div class="dialog-head">
+        <span class="dialog-badge" id="info-modal-badge">VUE</span>
+        <button type="button" class="dialog-close-btn" data-close-dialog aria-label="Close dialog">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"/>
+            <line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <h1 id="info-modal-title" class="dialog-title">About VUE</h1>
+      <div id="info-modal-body" class="dialog-body"></div>
+      <div class="dialog-actions">
+        <button type="button" class="btn btn-secondary" data-close-dialog>Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
